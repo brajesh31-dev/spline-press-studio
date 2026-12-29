@@ -1,0 +1,7 @@
+# Original curve specimens
+
+Spline Press uses deep ink-green, salmon and teal, a broad assertive sans-serif masthead juxtaposed with a Georgia italic word, and small monospaced specimen labels. The index is asymmetrical: a large typographic opening, original gesture artwork, then a two-column specimen section. Four gallery cards lead to related mathematical presets; the method and studio have separate quieter text pages.
+
+The official [Framer Outtake Studio marketplace listing](https://www.framer.com/marketplace/templates/outtake-studio/) supplied only a broad reference for expressive typography and editorial case hierarchy. No template code, layout specifics, images, text, fonts, assets, branding or Framer project was obtained or copied. Six SVG graphics use independently authored abstract curves, geometric frames and marks. Ribbon is an opposed gesture, Hook a broad returning curve, Loop a closed-looking abstract outline, Flare a rising gesture with duplicated start mark. The cover is separately composed. No existing font glyph or logo is represented; artworks are not screenshots of the bench and are not exact mathematical receipts.
+
+The native SVG bench draws the actual spatial cubic computation and intermediate polylines. Original underlay and left/right paths are visually distinct, with numeric text equivalents. No external media, audio or font downloads. Mobile grids use explicit minmax and wrapping navigation, not hidden overflow.
